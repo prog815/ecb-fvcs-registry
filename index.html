@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Секьюритизационные компании ЕС (ECB FVCs) — справочник ЕЦБ</title>
-<meta name="description" content="Справочник списка секьюритизационных компаний ЕС по данным Европейского центрального банка. Поиск по ID компании, LEI, названию, городу, адресу и управляющей компании. Страна и природа секьюритизации выбираются фильтрами. Данные обновляются ежеквартально.">
+<title>Специализированные финансовые общества ЕС (SPV / FVC) — справочник ЕЦБ</title>
+<meta name="description" content="Справочник списка специализированных финансовых обществ (SPV, FVC) ЕС по данным Европейского центрального банка. Поиск по ID компании, LEI, названию, городу, адресу и управляющей компании. Страна резидентства и вид секьюритизации выбираются фильтрами. Данные обновляются ежеквартально.">
 <link rel="canonical" href="https://prog815.github.io/ecb-fvcs-registry/">
-<meta property="og:title" content="Секьюритизационные компании ЕС (ECB FVCs) — справочник ЕЦБ">
-<meta property="og:description" content="Проверка компании в списке секьюритизационных компаний ЕЦБ. Поиск по ID, LEI, названию, городу, адресу и управляющей компании. Природа секьюритизации — через фильтры.">
+<meta property="og:title" content="Специализированные финансовые общества ЕС (SPV / FVC) — справочник ЕЦБ">
+<meta property="og:description" content="Проверка компании в списке FVC ЕЦБ. Поиск по ID, LEI, названию, городу, адресу и управляющей компании. Вид секьюритизации — через фильтры.">
 <meta property="og:url" content="https://prog815.github.io/ecb-fvcs-registry/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:image" content="https://prog815.github.io/banner.svg?v=1.0.1">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Секьюритизационные компании ЕС (ECB FVCs) — справочник ЕЦБ">
-<meta name="twitter:description" content="Список секьюритизационных компаний ЕЦБ: ID, LEI, наименование, город, адрес, природа секьюритизации и управляющая компания. Категории — фильтрами.">
+<meta name="twitter:title" content="Специализированные финансовые общества ЕС (SPV / FVC) — справочник ЕЦБ">
+<meta name="twitter:description" content="Список SPV-компаний ЕЦБ: ID, LEI, наименование, город, адрес, вид секьюритизации и управляющая компания. Категории — фильтрами.">
 <link rel="icon" type="image/svg+xml" href="https://prog815.github.io/favicon.svg?v=1.0.0">
 <meta name="theme-color" content="#ecfdf5">
 <meta name="theme-color" content="#052e16" media="(prefers-color-scheme: dark)">
@@ -23,8 +23,8 @@
 {
   "@context": "https://schema.org",
   "@type": "Dataset",
-  "name": "Список секьюритизационных компаний ЕЦБ (ECB Financial Vehicle Corporations — FVCs)",
-  "description": "Интерактивный справочник списка секьюритизационных компаний ЕС по данным Европейского центрального банка. Поиск по ID компании, LEI, наименованию, городу, адресу и управляющей компании. Страна и природа секьюритизации выбираются фильтрами и не участвуют в текстовом поиске. Справочник носит справочный характер и не заменяет официальные надзорные или лицензионные реестры.",
+  "name": "Список специализированных финансовых обществ ЕЦБ (Financial Vehicle Corporations — FVCs)",
+  "description": "Интерактивный справочник списка специализированных финансовых обществ ЕС (SPV / FVC) по данным Европейского центрального банка. Поиск по ID компании, LEI, наименованию, городу, адресу и управляющей компании. Страна резидентства и вид секьюритизации выбираются фильтрами и не участвуют в текстовом поиске. Справочник носит справочный характер и не заменяет официальные надзорные или лицензионные реестры.",
   "url": "https://prog815.github.io/ecb-fvcs-registry/",
   "isPartOf": {
     "@type": "WebSite",
@@ -126,8 +126,8 @@
   .sub{color:var(--muted);margin:0 0 12px;font-size:14px}
   .scenario{
     display:inline-block; margin-top:8px; font-size:12px; font-weight:600;
-    color:var(--closed, var(--synthetic)); background:var(--closed-bg, var(--synthetic-bg));
-    border:1px solid var(--closed-bd, var(--synthetic-bd)); border-radius:99px; padding:4px 12px;
+    color:var(--synthetic); background:var(--synthetic-bg);
+    border:1px solid var(--synthetic-bd); border-radius:99px; padding:4px 12px;
   }
 
   .bookmark-btn{
@@ -414,14 +414,14 @@
 <div class="wrap">
   <header class="hero">
     <div class="hero-top">
-      <h1>Секьюритизационные компании ЕС</h1>
+      <h1>Специализированные финансовые общества ЕС</h1>
       <button type="button" class="bookmark-btn" id="bookmark-btn" title="Добавить страницу в закладки браузера" aria-label="Добавить в закладки">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2a2 2 0 0 0-2 2v18l8-5 8 5V4a2 2 0 0 0-2-2H6zm0 2h12v14.5l-6-3.75L6 18.5V4z"/></svg>
         <span>В закладки</span>
       </button>
     </div>
-    <p class="sub">Справочник по списку секьюритизационных компаний ЕЦБ. Поиск по ID, LEI, названию, городу, адресу и управляющей компании. Страна и природа секьюритизации выбираются фильтрами.</p>
-    <span class="scenario">🏢 Секьюритизация ЕС — данные ЕЦБ</span>
+    <p class="sub">Справочник по списку SPV-компаний ЕЦБ (Financial Vehicle Corporations — FVC). Поиск по ID, LEI, названию, городу, адресу и управляющей компании. Страна резидентства и вид секьюритизации выбираются фильтрами.</p>
+    <span class="scenario">🏢 SPV / FVC — данные ЕЦБ</span>
   </header>
 
   <noscript>
@@ -434,24 +434,24 @@
     <div class="searchbar">
       <input id="q" type="text" autocomplete="off" spellcheck="false"
              placeholder="ID компании, LEI, название, город, адрес или управляющая компания..."
-             title="Точный поиск: ID компании — например BE0475161032; LEI — 20 символов; иначе — текстовый поиск по названию, городу, адресу, индексу и управляющей компании. Страна и природа секьюритизации выбираются фильтрами.">
+             title="Точный поиск: ID компании — например BE0475161032; LEI — 20 символов; иначе — текстовый поиск по названию, городу, адресу, индексу и управляющей компании. Страна резидентства и вид секьюритизации выбираются фильтрами.">
     </div>
     <div class="search-hint">
-      <b>Категории — фильтрами.</b> Текстовый поиск работает по ID, LEI, названию, адресу, городу и управляющей компании. Чтобы отобрать записи по стране или природе секьюритизации — используйте селекторы ниже.
+      <b>Категории — фильтрами.</b> Текстовый поиск работает по ID, LEI, названию, адресу, городу и управляющей компании. Чтобы отобрать записи по стране резидентства или виду секьюритизации — используйте селекторы ниже.
     </div>
 
     <div class="filters">
       <div class="filter-item">
-        <span class="filter-name">Страна</span>
-        <select id="f-country" autocomplete="off" title="Фильтр по стране компании">
+        <span class="filter-name">Страна резидентства</span>
+        <select id="f-country" autocomplete="off" title="Фильтр по стране резидентства компании">
           <option value="all">Все страны</option>
         </select>
       </div>
 
       <div class="filter-item">
-        <span class="filter-name">Природа секьюритизации</span>
-        <select id="f-nature" autocomplete="off" title="Фильтр по природе секьюритизации">
-          <option value="all">Все типы</option>
+        <span class="filter-name">Вид секьюритизации</span>
+        <select id="f-nature" autocomplete="off" title="Фильтр по виду секьюритизации">
+          <option value="all">Все виды</option>
         </select>
       </div>
     </div>
@@ -466,7 +466,7 @@
   <div id="status">
     <div class="spinner" aria-hidden="true"></div>
     <div class="loading-text">
-      <span id="loading-text">Загрузка списка секьюритизационных компаний ЕЦБ</span><span class="dots"><span>.</span><span>.</span><span>.</span></span>
+      <span id="loading-text">Загрузка списка SPV ЕЦБ</span><span class="dots"><span>.</span><span>.</span><span>.</span></span>
     </div>
     <div class="substatus">Файл ~209 КБ. Обычно несколько секунд.</div>
   </div>
@@ -476,7 +476,7 @@
   <button class="more" id="more" hidden>Показать ещё</button>
 
   <footer>
-    <p class="stats" id="footstats">Список секьюритизационных компаний ЕЦБ.</p>
+    <p class="stats" id="footstats">Список специализированных финансовых обществ ЕЦБ.</p>
     <p class="date-line" id="footdate"></p>
 
     <div class="links">
@@ -512,13 +512,13 @@
     </div>
 
     <div class="disc">
-      <p>🏢 <b>Что это за список.</b> Справочник показывает перечень секьюритизационных компаний ЕС из официального списка ЕЦБ — специальных юридических лиц (SPV), которые выпускают ценные бумаги под залог переданных активов. Запись подтверждает, что компания входит в этот перечень — но это не реестр лицензий и не оценка надёжности. Данные обновляются ежеквартально.</p>
+      <p>🏢 <b>Что это за список.</b> Справочник показывает перечень специализированных финансовых обществ (SPV / FVC) из официального списка ЕЦБ — компаний специального назначения, которые выпускают ценные бумаги под залог переданных им активов. Ближайший российский аналог — СФО (ФЗ № 39-ФЗ «О рынке ценных бумаг»). Запись подтверждает, что компания входит в перечень ЕЦБ — но это не реестр лицензий и не оценка надёжности. Данные обновляются ежеквартально.</p>
 
-      <p>🎛 <b>Природа секьюритизации — через фильтры.</b> Страна и природа секьюритизации (традиционная, синтетическая, иная передача активов, страховые SPV) выбираются выпадающими списками. Текстовый поиск по ним не работает, чтобы не смешивать точные коды и категории.</p>
+      <p>🎛 <b>Вид секьюритизации — через фильтры.</b> Страна резидентства и вид секьюритизации (традиционная, синтетическая, связанная со страховыми рисками, иная передача) выбираются выпадающими списками. Текстовый поиск по ним не работает, чтобы не смешивать точные коды и категории.</p>
 
-      <p>🏢 <b>Управляющая компания.</b> Если в списке ЕЦБ указана компания, управляющая SPV, она показана отдельным блоком — с названием, ID, LEI и страной. Это не обязательно головная организация группы, а обслуживающая управляющая компания.</p>
+      <p>🏢 <b>Управляющая компания.</b> Если в списке ЕЦБ указана компания, управляющая SPV, она показана отдельным блоком — с названием, ID, LEI и страной резидентства. Это не обязательно головная организация группы, а обслуживающая управляющая компания.</p>
 
-      <p>📅 <b>Обновление и контакты.</b> ЕЦБ обновляет список секьюритизационных компаний ежеквартально (в январе, апреле, июле и октябре); дата снимка указана внизу страницы. Сайтов, телефонов и email в этом списке нет — справочник их не показывает и не выдумывает.</p>
+      <p>📅 <b>Обновление и контакты.</b> ЕЦБ обновляет список SPV-компаний ежеквартально (в январе, апреле, июле и октябре); дата снимка указана внизу страницы. Сайтов, телефонов и email в этом списке нет — справочник их не показывает и не выдумывает.</p>
     </div>
   </footer>
 </div>
@@ -549,18 +549,19 @@
   var ID_INDEX = new Map();
   var LEI_INDEX = new Map();
 
-  // Инъективный паттерн: известные значения -> человекочитаемая подпись,
-  // неизвестное -> исходное как есть, пустое -> "Не указано".
+  // Русские термины по итогам анализа:
+  // Nature of securitisation → «Вид секьюритизации»
+  // Country of residence → «Страна резидентства»
   var NATURE_LABELS = {
     'Traditional securitisation': 'Традиционная секьюритизация',
     'Synthetic securitisation': 'Синтетическая секьюритизация',
-    'Insurance-linked': 'Связано со страхованием',
-    'Other transfer': 'Иная передача активов'
+    'Insurance-linked': 'Связанная со страховыми рисками',
+    'Other transfer': 'Иная передача рисков'
   };
   var NATURE_SHORT = {
     'Traditional securitisation': 'Традиционная',
     'Synthetic securitisation': 'Синтетическая',
-    'Insurance-linked': 'Страховая',
+    'Insurance-linked': 'ILS',
     'Other transfer': 'Иная передача'
   };
   var NATURE_CLASS = {
@@ -740,8 +741,7 @@
   }
 
   function cardClass(r){
-    var cls = 'card nature-' + natureClass(r.nature);
-    return cls;
+    return 'card nature-' + natureClass(r.nature);
   }
 
   function addressText(r){
@@ -834,7 +834,7 @@
       return a.label.localeCompare(b.label, 'ru');
     });
 
-    var html = ['<option value="all">Все типы (' + fmt(DATA.length) + ')</option>'];
+    var html = ['<option value="all">Все виды (' + fmt(DATA.length) + ')</option>'];
     for(var j=0; j<entries.length; j++){
       html.push(optionHTML(entries[j].value, entries[j].label, entries[j].count));
     }
@@ -906,7 +906,7 @@
   }
 
   var LOADING_PHASES = [
-    'Загрузка списка секьюритизационных компаний ЕЦБ',
+    'Загрузка списка SPV ЕЦБ',
     'Распаковка данных',
     'Подготовка карточек'
   ];
@@ -1017,12 +1017,12 @@
 
       var stats = 'В списке ' + fmt(total) + ' ' + plural(total, 'запись', 'записи', 'записей') +
         ': традиционная секьюритизация — ' + fmt(trad) +
-        ', иная передача активов — ' + fmt(oth) +
+        ', иная передача рисков — ' + fmt(oth) +
         ', синтетическая — ' + fmt(synth) +
-        ', страховые SPV — ' + fmt(ins);
+        ', связанная со страховыми рисками — ' + fmt(ins);
 
       if(unknownNature){
-        stats += ', природа не указана — ' + fmt(unknownNature);
+        stats += ', вид не указан — ' + fmt(unknownNature);
       }
 
       stats += '; LEI есть у ' + fmt(withLei) +
@@ -1126,17 +1126,17 @@
     var msg;
 
     if(activeDeepLinkCode){
-      msg = 'Компания с ID ' + esc(activeDeepLinkCode) + ' не найдена в списке ЕЦБ на ' + esc(ACT_DATE) + '.';
+      msg = 'Организация с ID ' + esc(activeDeepLinkCode) + ' не найдена в списке ЕЦБ на ' + esc(ACT_DATE) + '.';
     } else if(parsed.length === 1 && parsed[0].mode === 'lei'){
       msg = 'LEI ' + esc(parsed[0].value) + ' не найден в списке ЕЦБ на ' + esc(ACT_DATE) + '.';
     } else if(parsed.length === 1 && parsed[0].mode === 'id'){
       msg = 'ID ' + esc(parsed[0].value) + ' не найден в списке ЕЦБ на ' + esc(ACT_DATE) + '.';
     } else {
-      msg = 'Компания не найдена в списке ЕЦБ на ' + esc(ACT_DATE) + '.';
+      msg = 'Организация не найдена в списке ЕЦБ на ' + esc(ACT_DATE) + '.';
     }
 
-    msg += '<br>Возможно, компания не входит в этот перечень, указан другой ID или LEI, или нужная запись скрыта текущими фильтрами.';
-    msg += '<br>Страна и природа секьюритизации не ищутся текстом.';
+    msg += '<br>Возможно, организация не входит в этот перечень, указан другой ID или LEI, или нужная запись скрыта текущими фильтрами.';
+    msg += '<br>Страна резидентства и вид секьюритизации не ищутся текстом.';
     return '<div class="noresult">' + msg + '</div>';
   }
 
@@ -1196,7 +1196,7 @@
       try{
         var el = document.createElement('klassik-share');
         el.setAttribute('catalog', 'ecb-fvcs-registry');
-        el.setAttribute('title', 'Секьюритизационные компании ЕС');
+        el.setAttribute('title', 'Специализированные финансовые общества ЕС');
         el.setAttribute('text', shareText);
         el.setAttribute('url', '');
 
@@ -1253,7 +1253,7 @@
     }
     var mc = mgmtCountryDisplay(r);
     if(mc){
-      rows.push('<div class="mini-row"><span class="lbl">Страна:</span><span class="val">' + esc(mc) + '</span></div>');
+      rows.push('<div class="mini-row"><span class="lbl">Страна резидентства:</span><span class="val">' + esc(mc) + '</span></div>');
     }
 
     return '<div class="mgmt-block" title="Управляющая компания SPV из списка ЕЦБ">' +
@@ -1274,8 +1274,8 @@
       shareUrl
     ];
     if(r.lei) shareLines.push('LEI: ' + r.lei);
-    shareLines.push('Страна: ' + countryDisplay(r));
-    shareLines.push('Природа секьюритизации: ' + natureLabel(r.nature));
+    shareLines.push('Страна резидентства: ' + countryDisplay(r));
+    shareLines.push('Вид секьюритизации: ' + natureLabel(r.nature));
     if(r.mgmtName) shareLines.push('Управляющая компания: ' + r.mgmtName);
     var addr = addressText(r);
     if(addr) shareLines.push('Адрес: ' + addr);
@@ -1285,9 +1285,9 @@
     var details = [];
     details.push(detailRow('ID:', r.id, 'Идентификатор компании в списке ЕЦБ', queryTokens, { copy: r.id, kind: 'id' }));
     if(r.lei){
-      details.push(detailRow('LEI:', r.lei, 'Международный код юридического лица — Legal Entity Identifier', queryTokens, { copy: r.lei, kind: 'lei' }));
+      details.push(detailRow('LEI:', r.lei, 'Код идентификации юридического лица — Legal Entity Identifier', queryTokens, { copy: r.lei, kind: 'lei' }));
     }
-    details.push(detailRow('Страна:', countryDisplay(r), 'Страна компании из списка ЕЦБ', queryTokens, { copy: r.country || r.countrySource || '', kind: 'country', plain: true }));
+    details.push(detailRow('Страна резидентства:', countryDisplay(r), 'Страна резидентства компании из списка ЕЦБ', queryTokens, { copy: r.country || r.countrySource || '', kind: 'country', plain: true }));
     if(r.city){
       details.push(detailRow('Город:', r.city, 'Город из списка ЕЦБ', queryTokens));
     }
@@ -1299,7 +1299,7 @@
       details.push(detailRow('Адрес:', addr, 'Адресные поля из списка ЕЦБ', queryTokens, { full: true }));
     }
 
-    details.push(detailRow('Природа секьюритизации:', natureLabel(r.nature), 'Тип сделки секьюритизации', queryTokens, { plain: true }));
+    details.push(detailRow('Вид секьюритизации:', natureLabel(r.nature), 'Вид сделки секьюритизации', queryTokens, { plain: true }));
     if(r.natureSource && r.natureSource !== r.nature){
       details.push(detailRow('В источнике:', r.natureSource, 'Как записано в списке ЕЦБ', queryTokens, { full: true, plain: true }));
     }
@@ -1312,10 +1312,10 @@
     }
 
     var natCls = natureClass(r.nature);
-    row1 += '<span class="nature-badge ' + natCls + '" title="Природа секьюритизации">' + esc(natureShort(r.nature)) + '</span>';
+    row1 += '<span class="nature-badge ' + natCls + '" title="Вид секьюритизации">' + esc(natureShort(r.nature)) + '</span>';
 
-    row1 += '<span class="country-badge" title="Страна компании">🌍 ' + esc(countryDisplay(r)) + '</span>' +
-      '<span class="type-badge" title="Секьюритизационная компания ЕЦБ">🏢 FVC</span>' +
+    row1 += '<span class="country-badge" title="Страна резидентства компании">🌍 ' + esc(countryDisplay(r)) + '</span>' +
+      '<span class="type-badge" title="Специализированное финансовое общество / SPV ЕЦБ">🏢 FVC</span>' +
     '</div>';
 
     return '<article class="' + cardCls + '">' +
@@ -1463,7 +1463,7 @@
       var url = window.location.origin + window.location.pathname + '?code=' + encodeURIComponent(id);
       if(navigator.share){
         navigator.share({
-          title: 'Секьюритизационные компании ЕС',
+          title: 'Специализированные финансовые общества ЕС',
           text: text,
           url: url
         }).catch(function(){});
